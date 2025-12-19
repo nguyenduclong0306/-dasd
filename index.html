@@ -90,17 +90,19 @@
             top: 12px;
             right: 12px;
 
-            width: min(38vw, 180px);   /* TO hơn trên mobile */
-            aspect-ratio: 4 / 3;      /* giữ đúng tỉ lệ cam */
+            /* 👉 RỘNG x2, CAO x1.5 */
+            width: min(76vw, 360px);   /* 180 x 2 */
+            height: auto;
+            aspect-ratio: 4 / 3;       /* giữ tỉ lệ cam */
 
             border: 2px solid rgba(255, 215, 0, 0.8);
             border-radius: 12px;
 
             transform: scaleX(-1);
             opacity: 0.85;
-
             z-index: 200;
         }
+
 
 
         #error-log {
